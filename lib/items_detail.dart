@@ -276,9 +276,9 @@ showCustomDialog(
                                   ? drinkTemperature
                                   : null,
                             )),
-                      icon: const Icon(Icons.add_shopping_cart),
+                      icon: const Icon(Icons.calculate),
                       label: const Text(
-                        '加入購物車',
+                        '計算金額',
                         style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                       ),
                     ),

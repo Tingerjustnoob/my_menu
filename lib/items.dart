@@ -27,7 +27,7 @@ class MenuData {
       {'name': '千層蛋燒套餐', 'price': 90,'image':'web/icons/item_img/tamagoyaki_special.jpg','height':100,'width':100,'index':3,'description':['香濃起司','玉米','蛋','蔬菜沙拉']},
       {'name': '法式套餐', 'price': 85,'image':'web/icons/item_img/French_meal.jpg','height':100,'width':100,'index':4,'description':['麵抹蒜香','蔬菜沙拉','培根','薯餅','蛋']},
       {'name': '美式鬆餅特餐', 'price': 90,'image':'web/icons/item_img/pancake_special.jpg','height':100,'width':100,'index':4,'description':['松餅','美式炒蛋','培根','蛋']},
-      {'name': 'A、B、C餐飯', 'price': 85,'image':'web/icons/item_img/Pork_and_Eggs_with_salad_hamburger.jpg','height':100,'width':100,'description':'A、B、C餐飯'},
+      {'name': 'A、B、C餐飯', 'price': 85,'image':'web/icons/item_img/A餐.jpg','height':100,'width':100,'description':'A、B、C餐飯'},
       {'name': '幸福套餐', 'price': 90,'image':'web/icons/item_img/Pleasure_special.jpg','height':100,'width':100,'description':'幸福套餐'},
       {'name': '樂活套餐', 'price': 95,'image':'web/icons/item_img/lohas.jpg','height':100,'width':100,'description':'樂活套餐'},
       {'name': '都會套餐', 'price': 100,'image':'web/icons/item_img/city_special.jpg','height':100,'width':100,'description':'會都套餐'},
@@ -114,12 +114,12 @@ class MenuData {
       {
         'name': '蘿蔔糕',
         'price': 30,
-        'image': 'web/icons/item_img/not_available.jpg',
+        'image': 'web/icons/item_img/蘿菠糕.jpg',
       },
       {
         'name': '泡菜蘿蔔糕',
         'price': 40,
-        'image': 'web/icons/item_img/not_available.jpg',
+        'image': 'web/icons/item_img/蘿菠糕.jpg',
       },
       {
         'name': '鐵板麵',
@@ -149,7 +149,7 @@ class MenuData {
       {
         'name': '宮保雞丁鐵板麵',
         'price': 50,
-        'image': 'web/icons/item_img/not_available.jpg',
+        'image': 'web/icons/item_img/宮保雞丁.jpg',
       },
       {
         'name': '日式辛辣烏龍',
@@ -166,52 +166,52 @@ class MenuData {
       {
         'name': '鮮蔬',
         'price': 40,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '歐姆蛋',
         'price': 45,
         'noExtraEgg': true,
-        'image': 'web/icons/item_img/not_available.jpg'  , 
+        'image': 'web/icons/item_img/貝果.jpg'  , 
       },
       {
         'name': '鮪魚',
         'price': 45,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '檸檬雞',
         'price': 50,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '燻雞',
         'price': 50,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '培根芝士',
         'price': 55,
         'noExtraCheese': true,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '香烤雞腿',
         'price': 60,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '卡啦雞腿',
         'price': 65,
         'optionLabel': '請選擇口味',
         'options': ['原味', '辣味'],
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
       {
         'name': '超厚牛肉芝士',
         'price': 80,
         'noExtraCheese': true,
-        'image': 'web/icons/item_img/not_available.jpg'  ,
+        'image': 'web/icons/item_img/貝果.jpg'  ,
       },
     ],
     '捲餅系列': [
@@ -267,7 +267,7 @@ class MenuData {
         'price': 95,
         'optionLabel': '請選擇醬料',
         'options': ['茄汁', '奶油', '青醬'],
-        'image': 'web/icons/item_img/not_available.jpg',
+        'image': 'web/icons/item_img/燉飯.jpg',
       },
       {
         'name': '德式百匯',

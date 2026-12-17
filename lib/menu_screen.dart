@@ -219,8 +219,8 @@ class _MenuScreenState extends State<MenuScreen> with TickerProviderStateMixin {
           IconButton(
             onPressed: _openCart,
             tooltip:
-                '購物車（${_cart.fold<int>(0, (sum, item) => sum + item.quantity)} 件）',
-            icon: const Icon(Icons.shopping_cart_outlined),
+                '計算金額（${_cart.fold<int>(0, (sum, item) => sum + item.quantity)} 件）',
+            icon: const Icon(Icons.calculate, size: 50),
           ),
           PopupMenuButton<ThemeMode>(
             tooltip: '選擇顯示模式',

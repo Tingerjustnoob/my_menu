@@ -38,17 +38,17 @@ class _CartScreenState extends State<CartScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('購物車'),
+        title: const Text('計算金額'),
         actions: [
           IconButton(
-            tooltip: '關閉購物車',
+            tooltip: '計算金額',
             onPressed: () => Navigator.of(context).pop(),
             icon: const Icon(Icons.close),
           ),
         ],
       ),
       body: widget.items.isEmpty
-          ? const Center(child: Text('購物車目前沒有餐點'))
+          ? const Center(child: Text('目前沒有餐點'))
           : Column(
               children: [
                 Expanded(
@@ -151,7 +151,7 @@ class OrderSummaryScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final orderText = '您好，我想要訂餐。\n${spokenLines.join('，\n')}。\n謝謝。';
+    final orderText = '您好，我想要計算餐點金額。\n${spokenLines.join('，\n')}。\n謝謝。';
     return Scaffold(
       appBar: AppBar(title: const Text('餐點明細')),
       body: ListView(
@@ -185,7 +185,7 @@ class OrderSummaryScreen extends StatelessWidget {
                           await Clipboard.setData(ClipboardData(text: orderText));
                           if (!dialogContext.mounted) return;
                           ScaffoldMessenger.of(dialogContext).showSnackBar(
-                            const SnackBar(content: Text('已複製訂餐內容')),
+                            const SnackBar(content: Text('已複製餐點計算內容')),
                           );
                         } catch (_) {
                           if (!dialogContext.mounted) return;
